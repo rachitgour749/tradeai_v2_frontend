@@ -1,0 +1,22 @@
+{
+  "IIFL":{
+      "secretKey": "",
+      "appKey": "",
+      "source": "",
+      "url": ""
+  },
+
+  "MOSWAL":{            
+        "userID" : "",
+        "password" : "",
+        "PANorDOB" : "",
+        "vendorId" : "",
+        "Apikey" : "",
+        "clientcode" : "",
+        "totp" : "", 
+        "SourceId" : "",
+        "BrowserName" : "",
+        "BrowserVersion" : ""
+  }
+  
+}  

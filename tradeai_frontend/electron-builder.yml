@@ -1,0 +1,41 @@
+appId: com.WealthWisers.in
+productName: TradeAi1
+copyright: >
+  Copyright © Wealthwisers Technologies Pvt. Ltd.
+
+directories:
+  output: dist
+  buildResources: resources
+
+files:
+  - from: .
+    filter:
+      - "package.json"
+      - "dist/main/**"
+      - "dist/preload/**"
+      - "dist/renderer/**"
+      - "splash/**"
+      - "websocket/**"
+      - "shared/**"
+      - "!**/*.map"
+      - "!backend/**"
+      - "!symbolList.csv"
+
+extraResources:
+  - from: backend
+    to: backend
+    filter:
+      - "**/*"
+      - "!db.sqlite3"
+      - "!logs/**"
+  - from: symbolList.csv
+    to: symbolList.csv
+  - from: cliprogram
+    to: cli
+
+
+asar: true
+asarUnpack: []
+compression: maximum
+removePackageScripts: true
+publish: null

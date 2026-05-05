@@ -1,0 +1,30 @@
+# Dependency directories
+node_modules/
+venv/
+.venv/
+env/
+.env
+
+# Build outputs
+dist/
+build/
+*.exe
+*.spec
+*.rar
+
+# Databases
+*.sqlite3
+db.sqlite3
+
+# Logs
+*.log
+logs/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db

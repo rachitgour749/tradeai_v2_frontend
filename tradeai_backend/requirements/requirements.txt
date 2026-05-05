@@ -1,0 +1,30 @@
+Orderbook
+
+1. MOSWAL 
+AppOrderID is empty
+
+AppOrderID value should be BoEntryOrderId
+
+2.MOSWAL
+
+"OrderStatus": should be Executed,Rejected and Pending, [Traded, Error, Cancel]
+
+3. IIFL (ANJANROY ACCOUNT)
+
+a. unable to modify or cancel order
+
+4. Tradebooks response is different
+	required columns: 
+	Broker, OrderAverageTradedPrice, AppOrderID,
+	OrderStatus, ExchangeTransactTime, OrderQuantity, TradingSymbol,
+	OrderType, OrderSide, ClientID
+	
+
+5. netpositions are different 
+	required columns:
+	 Broker, AccountID, TradingSymbol, Quantity, OpenBuyQuantity,
+         OpenSellQuantity, BuyAveragePrice, SellAveragePrice, MTM,
+         RealizedMTM,UnrealizedMTM,ExchangeSegment,ExchangeInstrumentId,
+      	 ProductType
+
+

@@ -1,0 +1,250 @@
+MOSWAL
+
+###############################################Login:>#######################################################
+
+res:>
+{
+    "message": "Logged in",
+    "data": [
+        {
+            "MOSWAL": [
+                {
+                    "SRKH1298": "success"
+                }
+            ]
+        }
+    ],
+    "error": false,
+    "status": "success",
+    "method": "POST"
+}
+
+###################################################PlaceOrder:>################################################
+req:>
+{
+    "SRKH1298": {
+        "OrderSide": "BUY",
+        "Symbol": "CENTRALBK",
+        "Quantity": 1,
+        "LimitPrice": 0,
+        "SLTriggerPrice": 0,
+        "Exchange": "NSECM",
+        "LotSize": 1,
+        "Scripcode": 14894,
+        "ProductType": "NRML",
+        "OrderType": "MARKET"
+    }
+}
+
+res:>
+{
+    "message": "Order Placement Status",
+    "data": [
+        {
+            "SRKH1298": "2300002SRKH1298"
+        }
+    ],
+    "error": false,
+    "status": "success",
+    "method": "POST"
+}
+
+
+####################################OrderStatus:> #############################################################
+req:>
+ {"client_ids": ["SRKH1298"]}
+res:>
+
+{
+    "message": "POST request received",
+    "data": [
+        {
+            "ordercategory": "NORMAL",
+            "clientid": "SRKH1298",
+            "exchange": "NSE",
+            "symboltoken": 14894,
+            "symbol": "CENTRALBK EQ",
+            "series": "EQ",
+            "expirydate": "0",
+            "strikeprice": 0,
+            "optiontype": "EQ",
+            "orderid": "1000000034300881",
+            "orderinitiatorid": "SRKH1298",
+            "ordertype": "Limit",
+            "orderduration": "Day",
+            "producttype": "DELIVERY",
+            "error": "",
+            "orderstatus": "Traded",
+            "buyorsell": "BUY",
+            "totalqtyremaining": 0,
+            "orderqty": 1,
+            "qtytradedtoday": 1,
+            "disclosedqty": 0,
+            "price": 0,
+            "triggerprice": 0,
+            "entrydatetime": "23-Oct-2023 13:57:27",
+            "lastmodifiedtime": "23-Oct-2023 13:57:27",
+            "vendor": "MOFSL",
+            "uniqueorderid": "2300002SRKH1298",
+            "goodtilldate": "0",
+            "algoid": 0,
+            "algocategory": 0,
+            "averageprice": 43.4,
+            "totalqtytraded": 1,
+            "lotsize": 1,
+            "tag": "TTThickC",
+            "recordinserttime": "23-Oct-2023 13:57:28",
+            "participantcode": "",
+            "Broker": "MOSWAL",
+            "ClientName": null
+        },
+        {
+            "ordercategory": "NORMAL",
+            "clientid": "SRKH1298",
+            "exchange": "NSE",
+            "symboltoken": 14894,
+            "symbol": "CENTRALBK EQ",
+            "series": "EQ",
+            "expirydate": "0",
+            "strikeprice": 0,
+            "optiontype": "EQ",
+            "orderid": "0",
+            "orderinitiatorid": "SRKH1298",
+            "ordertype": "Limit",
+            "orderduration": "Day",
+            "producttype": "DELIVERY",
+            "error": "*** Total Capital: 2, Utilised: 0, Available: 2, Order Margin: 13.42, Margin exceeded by 11.42, REJSTART30,20,2,0REJEND",
+            "orderstatus": "Error",
+            "buyorsell": "BUY",
+            "totalqtyremaining": 1,
+            "orderqty": 1,
+            "qtytradedtoday": 0,
+            "disclosedqty": 0,
+            "price": 0,
+            "triggerprice": 0,
+            "entrydatetime": "0",
+            "lastmodifiedtime": "0",
+            "vendor": "MOFSL",
+            "uniqueorderid": "2300001SRKH1298",
+            "goodtilldate": "0",
+            "algoid": 0,
+            "algocategory": 0,
+            "averageprice": 0,
+            "totalqtytraded": 0,
+            "lotsize": 1,
+            "tag": "TTThickC",
+            "recordinserttime": "23-Oct-2023 11:14:27",
+            "participantcode": "",
+            "Broker": "MOSWAL",
+            "ClientName": null
+        }
+    ]
+}
+
+#############################################TradeBook:> ######################################################
+
+{
+    "message": "POST request received",
+    "data": [
+        {
+            "clientid": "SRKH1298",
+            "exchange": "NSE",
+            "symboltoken": 14894,
+            "producttype": "DELIVERY",
+            "symbol": "CENTRALBK EQ",
+            "instrumenttype": "",
+            "series": "EQ",
+            "strikeprice": 0,
+            "optiontype": "EQ",
+            "expirydate": "0",
+            "lotsize": 1,
+            "precision": 2,
+            "multiplier": 1,
+            "tradeprice": 43.4,
+            "tradeqty": 1,
+            "tradevalue": 43.4,
+            "buyorsell": "BUY",
+            "orderid": "1000000034300881",
+            "tradeno": "4331089",
+            "tradetime": "23-Oct-2023 13:57:27",
+            "uniqueorderid": "2300002SRKH1298",
+            "Broker": "MOSWAL",
+            "ClientName": null
+        }
+    ]
+}
+
+############################################Net Positions:>##################################################
+
+{
+    "message": "POST request received",
+    "data": [
+        {
+            "exchange": "NSE",
+            "clientcode": "SRKH1298",
+            "productname": "DELIVERY",
+            "symboltoken": 14894,
+            "symbol": "CENTRALBK EQ",
+            "buyquantity": 1,
+            "buyamount": 43.4,
+            "sellquantity": 0,
+            "sellamount": 0,
+            "daybuyquantity": 1,
+            "daybuyamount": 43.4,
+            "daysellquantity": 0,
+            "daysellamount": 0,
+            "LTP": 43.45,
+            "marktomarket": 0,
+            "bookedprofitloss": 0,
+            "cfbuyquantity": 0,
+            "cfbuyamount": 0,
+            "cfsellquantity": 0,
+            "cfsellamount": 0,
+            "actualbookedprofitloss": 0,
+            "actualmarktomarket": 0,
+            "series": "EQ",
+            "expirydate": "0",
+            "strikeprice": 0,
+            "optiontype": "EQ",
+            "Broker": "MOSWAL",
+            "ClientName": null
+        }
+    ]
+}
+
+Margin:>
+
+{
+    "message": "POST request received",
+    "data": [
+        {
+            "SRKH1298": {
+                "Bal": 88.99,
+                "Broker": "MOSWAL"
+            }
+        }
+    ]
+}
+####No data in holdings
+
+
+############################################### MODIFY-ORDER #######################################################
+req:>
+{
+    "MDS0002":
+        {
+        "BrokerOrderId": "1900001SRKH1298",
+        "Exchange": "NSECM",
+        "ScripCode": 14894,
+        "UniqueIdentifier": "TradeTezzThiccClient"
+        }
+}
+res:>
+{
+    "message": "Order Modification Status",
+    "data": [],
+    "error": false,
+    "status": "success",
+    "method": "PUT"
+}
+

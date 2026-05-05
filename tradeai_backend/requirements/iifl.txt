@@ -1,0 +1,272 @@
+IIFL:>
+
+#######################################Login######################################
+
+req:>
+{
+    "IIFL": [
+         {"client_code": "ANJANROY",
+         "apiKey": "cb9c0603ab886abf901784",
+         "secretKey": "Kbnf376#9O"
+         }
+    ]
+}
+res:>
+{
+    "message": "Logged in",
+    "data": [
+        {
+            "IIFL": [
+                {
+                    "ANJANROY": "success"
+                }
+            ]
+        }
+    ],
+    "error": false,
+    "status": "success",
+    "method": "POST"
+}
+
+########################################place order################################
+req:> 
+{
+    "ANJANROY": {
+        "OrderSide": "BUY",
+        "Symbol": "CENTRALBK",
+        "Quantity": 1,
+        "LimitPrice": 1,
+        "SLTriggerPrice": 1,
+        "Exchange": "NSECM",
+        "LotSize": 1,
+        "Scripcode": 14894,
+        "ProductType": "NRML",
+        "OrderType": "LIMIT"
+    }
+}
+
+res:>
+{
+    "message": "Order Placement Status",
+    "data": [
+        {
+            "ANJANROY": 1209507572
+        }
+    ],
+    "error": false,
+    "status": "success",
+    "method": "POST"
+}
+
+######################################OrderBook###################################
+req:>
+ {"client_ids": ["ANJANROY"]}
+res:>
+{
+    "message": "POST request received",
+    "data": [
+        {
+            "LoginID": "ANJANROY",
+            "ClientID": "ANJANROY",
+            "AppOrderID": 1209507572,
+            "OrderReferenceID": "",
+            "GeneratedBy": "TWSAPI",
+            "ExchangeOrderID": "",
+            "OrderCategoryType": "NORMAL",
+            "ExchangeSegment": "NSECM",
+            "ExchangeInstrumentID": 14894,
+            "OrderSide": "BUY",
+            "OrderType": "Limit",
+            "ProductType": "NRML",
+            "TimeInForce": "DAY",
+            "OrderPrice": 1,
+            "OrderQuantity": 1,
+            "OrderStopPrice": 0,
+            "OrderStatus": "Rejected",
+            "OrderAverageTradedPrice": "",
+            "LeavesQuantity": 1,
+            "CumulativeQuantity": 0,
+            "OrderDisclosedQuantity": 0,
+            "OrderGeneratedDateTime": "19-10-2023 11:29:43",
+            "ExchangeTransactTime": "19-10-2023 11:29:43",
+            "TradingSymbol": "CENTRALBK",
+            "LastUpdateDateTime": "19-10-2023 11:29:43",
+            "OrderExpiryDate": "01-01-1980 00:00:00",
+            "CancelRejectReason": "OEMS:RMS-Check Price Range Based On LTP - Current: 1.00, Low Price Range: 23.45, High Price Range: 70.35, LTP : 46.9 for entity [Client]-[ANJANROY] across [ALL|ALL|ALL]",
+            "OrderUniqueIdentifier": "TTThickC",
+            "OrderLegStatus": "SingleOrderLeg",
+            "BoLegDetails": 0,
+            "IsSpread": false,
+            "BoEntryOrderId": "",
+            "MessageCode": 9004,
+            "MessageVersion": 4,
+            "TokenID": 0,
+            "ApplicationType": 0,
+            "SequenceNumber": 0,
+            "IsAMO": false,
+            "Broker": "IIFL"
+        }
+    ]
+}
+
+##empty responses in tradebook and net positions as orders were rejected
+
+###################################################### margin ####################################################
+req:>
+ {"client_ids": ["ANJANROY"]}
+res:>
+{
+    "message": "POST request received",
+    "data": [
+        {
+            "ANJANROY": {
+                "cashAvailable": "631",
+                "collateral": 0,
+                "marginUtilized": "0",
+                "netMarginAvailable": "631",
+                "MTM": "0",
+                "UnrealizedMTM": "0",
+                "RealizedMTM": "0",
+                "Broker": "IIFL"
+            }
+        }
+    ]
+}
+
+########################TRADEBOOK#############################################
+{
+            "LoginID": "ANJANROY",
+            "ClientID": "ANJANROY",
+            "AppOrderID": 1210009057,
+            "OrderReferenceID": "",
+            "GeneratedBy": "TWSAPI",
+            "ExchangeOrderID": "1000000040146494",
+            "OrderCategoryType": "NORMAL",
+            "ExchangeSegment": "NSECM",
+            "ExchangeInstrumentID": 14894,
+            "OrderSide": "SELL",
+            "OrderType": "Market",
+            "ProductType": "NRML",
+            "TimeInForce": "DAY",
+            "OrderPrice": 0,
+            "OrderQuantity": 1,
+            "OrderStopPrice": 0,
+            "OrderStatus": "Executed",
+            "OrderAverageTradedPrice": "42.75",
+            "LeavesQuantity": 0,
+            "CumulativeQuantity": 1,
+            "OrderDisclosedQuantity": 0,
+            "OrderGeneratedDateTime": "25-10-2023 14:44:43",
+            "ExchangeTransactTime": "25-10-2023 14:44:43",
+            "LastUpdateDateTime": "25-10-2023 14:44:43",
+            "OrderUniqueIdentifier": "TTThickC",
+            "OrderLegStatus": "SingleOrderLeg",
+            "LastTradedPrice": 42.75,
+            "LastTradedQuantity": 1,
+            "LastExecutionTransactTime": "25-10-2023 14:44:43",
+            "ExecutionID": "5057912",
+            "TradingSymbol": "CENTRALBK",
+            "ExecutionReportIndex": 3,
+            "IsSpread": false,
+            "MessageCode": 9005,
+            "MessageVersion": 4,
+            "TokenID": 0,
+            "ApplicationType": 0,
+            "SequenceNumber": 0,
+            "Broker": "IIFL"
+        }
+
+################################################ NET POSITIONS ##############################################
+{
+    "message": "POST request received",
+    "data": [
+        {
+            "AccountID": "ANJANROY",
+            "TradingSymbol": "CENTRALBK",
+            "ExchangeSegment": "NSECM",
+            "ExchangeInstrumentId": "14894",
+            "ProductType": "NRML",
+            "Marketlot": "1",
+            "Multiplier": "1",
+            "BuyAveragePrice": "0",
+            "SellAveragePrice": "42.75",
+            "OpenBuyQuantity": "0",
+            "OpenSellQuantity": "1",
+            "Quantity": "-1",
+            "BuyAmount": "0",
+            "SellAmount": "42.75",
+            "NetAmount": "42.75",
+            "UnrealizedMTM": "0.00",
+            "RealizedMTM": "0.00",
+            "MTM": "0.00",
+            "BEP": "0.00",
+            "SumOfTradedQuantityAndPriceBuy": "0",
+            "SumOfTradedQuantityAndPriceSell": "42.75",
+            "StatisticsLevel": "ParentLevel",
+            "IsInterOpPosition": false,
+            "childPositions": {},
+            "MessageCode": 9002,
+            "MessageVersion": 1,
+            "TokenID": 0,
+            "ApplicationType": 0,
+            "SequenceNumber": 0,
+            "Broker": "IIFL"
+        }
+    ]
+}
+
+############################################## HOLDINGS ######################################################
+[
+        {
+            "ISIN": "INE683A01023",
+            "RMSHoldingId": 159165,
+            "ClientId": "ANJANROY",
+            "ExchangeNSEInstrumentId": 5948,
+            "ExchangeBSEInstrumentId": 532218,
+            "ExchangeMSEInstrumentId": 0,
+            "HoldingType": 2,
+            "HoldingQuantity": 1,
+            "CollateralValuationType": 1,
+            "Haircut": 36,
+            "CollateralQuantity": 1,
+            "CreatedBy": "ADMIN2",
+            "LastUpdatedBy": "ADMIN2",
+            "CreatedOn": "2023-10-25T06:45:31",
+            "LastUpdatedOn": "2023-10-25T06:45:31",
+            "UsedQuantity": 0,
+            "IsCollateralHolding": true,
+            "BuyAvgPrice": -1,
+            "IsBuyAvgPriceProvided": false,
+            "AuthorizeQuantity": 0,
+            "IsNeedToDelete": false,
+            "PledgeQuantity": 0,
+            "IsPledgeHolding": false,
+            "Broker": "IIFL"
+        },
+        {
+            "ISIN": "INE483A01010",
+            "RMSHoldingId": 159167,
+            "ClientId": "ANJANROY",
+            "ExchangeNSEInstrumentId": 14894,
+            "ExchangeBSEInstrumentId": 532885,
+            "ExchangeMSEInstrumentId": 0,
+            "HoldingType": 2,
+            "HoldingQuantity": 14,
+            "CollateralValuationType": 1,
+            "Haircut": 37,
+            "CollateralQuantity": 14,
+            "CreatedBy": "ADMIN2",
+            "LastUpdatedBy": "ADMIN2",
+            "CreatedOn": "2023-10-25T06:45:31",
+            "LastUpdatedOn": "2023-10-25T06:45:31",
+            "UsedQuantity": 0,
+            "IsCollateralHolding": true,
+            "BuyAvgPrice": -1,
+            "IsBuyAvgPriceProvided": false,
+            "AuthorizeQuantity": 0,
+            "IsNeedToDelete": false,
+            "PledgeQuantity": 0,
+            "IsPledgeHolding": false,
+            "Broker": "IIFL"
+        }
+    ]

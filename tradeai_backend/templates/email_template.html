@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+        }
+        .container {
+            max-width: 600px;
+            margin: auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+        }
+        .header {
+            font-size: 1.2em;
+            margin-bottom: 20px;
+        }
+        .content {
+            margin-bottom: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+        table, th, td {
+            border: 1px solid #ccc;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+        .signature {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            Dear {{receiver_name}},
+        </div>
+        <div class="content">
+            Kindly confirm that the following orders can be placed in your {{broker}} trading account (Client ID: {{client_id}}) on {{date}}.
+        </div>
+        <div class="content">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Symbol</th>
+                        <th>Quantity</th>
+                        <th>Order Side</th>
+                        <th>Order Type</th>
+                        <th>Exchange</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for order in orders %}
+                    <tr>
+                        <td>{{ order.Symbol }}</td>
+                        <td>{{ order.Quantity }}</td>
+                        <td>{{ order.OrderSide }}</td>
+                        <td>{{ order.OrderType }}</td>
+                        <td>{{ order.Exchange }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        <div class="signature">
+            Thanks and Regards,<br>
+            MoneyCompound Solutions<br>
+        </div>
+    </div>
+</body>
+</html>
